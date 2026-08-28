@@ -1,0 +1,11 @@
+﻿Name: Rahul Kumar
+
+Education:
+B.E. Computer Science
+
+Skills:
+Python, SQL, Pandas, Power BI, Excel
+
+Experience:
+1 year internship in Python development.
+Worked with data analysis and SQL queries.

@@ -1,0 +1,6 @@
+pypdf
+python-docx
+scikit-learn
+pandas
+python-dotenv
+requests

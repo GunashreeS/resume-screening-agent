@@ -1,0 +1,30 @@
+Job Title: Junior Data Analyst
+
+Job Description:
+
+We are looking for a Junior Data Analyst who can analyze data,
+create reports, and provide useful business insights.
+
+Required Skills:
+- Python
+- SQL
+- Pandas
+- Excel
+- Power BI
+- Data Analysis
+- Basic Statistics
+
+Education:
+Bachelor's degree in Computer Science, Information Technology,
+Data Science, Statistics, or a related field.
+
+Experience:
+0-2 years of experience in data analysis, internships, or
+related technical roles.
+
+Responsibilities:
+- Analyze and clean datasets.
+- Write SQL queries.
+- Use Python and Pandas for data analysis.
+- Create dashboards and reports.
+- Communicate findings clearly.

@@ -1,0 +1,11 @@
+Name: Sneha Kumar
+
+Education:
+B.E. Computer Science
+
+Skills:
+Python, SQL, Pandas, Power BI, Excel, Data Analysis
+
+Experience:
+1.5 years experience in data analysis.
+Built Power BI dashboards and automated reports using Python.

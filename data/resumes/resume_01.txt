@@ -1,0 +1,11 @@
+Name: Priya Sharma
+
+Education:
+B.Sc. Statistics
+
+Skills:
+Python, SQL, Pandas, Excel, Power BI, Data Analysis, Statistics
+
+Experience:
+2 years of experience as a Data Analyst.
+Created dashboards and analyzed business data using SQL and Python.

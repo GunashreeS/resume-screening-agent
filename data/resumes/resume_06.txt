@@ -1,0 +1,11 @@
+Name: Neha Joshi
+
+Education:
+B.Com
+
+Skills:
+Excel, SQL, Power BI, Data Analysis
+
+Experience:
+2 years experience in reporting and business analysis.
+Created Excel reports and Power BI dashboards.

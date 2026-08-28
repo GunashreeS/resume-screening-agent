@@ -1,0 +1,11 @@
+Name: Pooja Verma
+
+Education:
+B.Tech Information Technology
+
+Skills:
+Python, Java, SQL
+
+Experience:
+1 year software development experience.
+Worked on backend applications and database queries.

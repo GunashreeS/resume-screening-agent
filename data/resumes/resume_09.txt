@@ -1,0 +1,11 @@
+Name: Aishwarya R
+
+Education:
+B.Sc. Mathematics
+
+Skills:
+Python, SQL, Excel, Statistics, Data Analysis
+
+Experience:
+1 year internship in analytics.
+Performed statistical analysis and created Excel reports.

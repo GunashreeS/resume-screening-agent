@@ -1,0 +1,11 @@
+Name: Ananya Rao
+
+Education:
+B.E. Information Science
+
+Skills:
+Python, SQL, Excel, Pandas
+
+Experience:
+1 year internship in data analytics.
+Worked on SQL queries, data cleaning and Excel reports.

@@ -1,0 +1,11 @@
+Name: Divya Patel
+
+Education:
+BCA
+
+Skills:
+Java, HTML, CSS, JavaScript, MySQL
+
+Experience:
+1 year experience as a web developer.
+Worked mainly on frontend development and web applications.

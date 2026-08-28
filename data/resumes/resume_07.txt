@@ -1,0 +1,11 @@
+Name: Meena Rao
+
+Education:
+B.E. Computer Science
+
+Skills:
+Python, SQL, Pandas, Excel, Power BI, Data Analysis, Basic Statistics
+
+Experience:
+2 years as a Junior Data Analyst.
+Worked with large datasets, SQL queries, Python and Power BI.

@@ -1,0 +1,201 @@
+[
+    {
+        "Rank": 1,
+        "Candidate": "resume_07",
+        "NLP Similarity": 54.72,
+        "Skill Match": 100.0,
+        "Final Score": 81.89,
+        "Recommendation": "Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel",
+            "Power BI",
+            "Data Analysis",
+            "Basic Statistics"
+        ],
+        "Missing Skills": [],
+        "AI Reasoning": "Based on the job description and candidate resume, here's the evaluation:\n\n**Why the candidate is a good match:**\nThe candidate has matched most of the required skills, including Python, SQL, Pandas, Excel, Power BI, Data Analysis, and Basic Statistics. This indicates that the candidate has a solid foundation in data analysis tools and techniques.\n\n**Important strengths:**\nThe candidate's matching skills and experience in internships or related technical roles demonstrate their potential to learn and adapt quickly.\n\n**Important skill gaps:**\nThe candidate is missing experience in data visualization tools, specifically Tableau or other data visualization software, which is not mentioned in the job description but is often a valuable skill in the field of data analysis.\n\n**Final recommendation:**\nShortlist the candidate. Although the candidate is missing a specific skill, their overall matching skills and experience suggest that they have the potential to learn and fill the gap. A brief interview or skills assessment could further assess their abilities in data visualization and provide additional insight into their strengths and weaknesses."
+    },
+    {
+        "Rank": 2,
+        "Candidate": "resume_01",
+        "NLP Similarity": 53.6,
+        "Skill Match": 85.71,
+        "Final Score": 72.87,
+        "Recommendation": "Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "Missing Skills": [
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "Based on the provided job description and candidate resume, here's my evaluation:\n\n**Why the candidate is a good match:**\nThe candidate has most of the required skills, including Python, SQL, Pandas, Excel, Power BI, and Data Analysis. This aligns well with the job description's requirements.\n\n**Important strengths:**\nThe candidate has a good foundation in data analysis and technical skills, which is evident from their matched skills. They also have a related field education, which is a plus.\n\n**Important skill gaps:**\nThe candidate is missing Basic Statistics, which is a crucial aspect of data analysis. Although Data Analysis is a matched skill, it's essential to recognize that Basic Statistics is a more specific skill that requires attention.\n\n**Final recommendation:**\nShortlist the candidate. While they have some gaps, their overall technical skills and education align well with the job description. With some focus on developing their Basic Statistics skills, they have a strong foundation to build upon."
+    },
+    {
+        "Rank": 3,
+        "Candidate": "resume_05",
+        "NLP Similarity": 52.14,
+        "Skill Match": 85.71,
+        "Final Score": 72.28,
+        "Recommendation": "Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel",
+            "Data Analysis",
+            "Basic Statistics"
+        ],
+        "Missing Skills": [
+            "Power BI"
+        ],
+        "AI Reasoning": "Evaluation:\n\n1. Why the candidate is a good or weak match: The candidate matches the required skills for the Junior Data Analyst position, with 7 out of 8 skills listed in the job description. However, the absence of Power BI skills might be a concern.\n\n2. Important strengths: The candidate has a good foundation in Python, SQL, Pandas, Excel, Data Analysis, and Basic Statistics, which are essential skills for a Junior Data Analyst.\n\n3. Important skill gaps: The most significant skill gap is Power BI, which is a crucial tool for data visualization and business intelligence. Although the candidate has skills in Excel, Power BI is a more advanced tool that requires specific knowledge and expertise.\n\n4. Final recommendation: Do Not Shortlist. While the candidate has a strong foundation in core data analysis skills, the lack of Power BI skills makes them a less competitive candidate for the Junior Data Analyst position."
+    },
+    {
+        "Rank": 4,
+        "Candidate": "resume_03",
+        "NLP Similarity": 49.52,
+        "Skill Match": 85.71,
+        "Final Score": 71.23,
+        "Recommendation": "Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "Missing Skills": [
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "**Evaluation of Candidate resume_03**\n\n**Why the candidate is a good match:** The candidate has a strong foundation in programming languages (Python, SQL, Pandas), data analysis tools (Excel, Power BI), and relevant skills (Data Analysis). They also have a relevant educational background in Computer Science or related fields.\n\n**Important strengths:**\n\n* Demonstrated proficiency in Python, SQL, and Pandas, which are essential tools for data analysis.\n* Familiarity with data visualization tools like Power BI and Excel, which will be useful for creating reports.\n* Relevant educational background in Computer Science or related fields, which provides a solid foundation in data analysis and statistics.\n\n**Important skill gaps:**\n\n* Lack of specific experience in data analysis, which may raise concerns about their ability to apply theoretical knowledge to real-world problems.\n* Missing skill in Basic Statistics, which is a crucial aspect of data analysis.\n\n**Final recommendation:** Do Not Shortlist. While the candidate has a good foundation in programming languages and data analysis tools, the lack of specific experience and Basic Statistics skills raise concerns about their ability to perform the job requirements. Further evaluation or additional information would be necessary to determine their suitability for the position."
+    },
+    {
+        "Rank": 5,
+        "Candidate": "test_resume",
+        "NLP Similarity": 38.69,
+        "Skill Match": 85.71,
+        "Final Score": 66.9,
+        "Recommendation": "Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "Missing Skills": [
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "**Matched Candidate Evaluation: test_resume**\n\n**Match Ratio: 66.9%**\n\n**Strengths:**\n\n* The candidate has matched most of the required skills, including Python, SQL, Pandas, Excel, Power BI, and Data Analysis, which are essential for a Junior Data Analyst role.\n* The candidate's educational background in a related field is also a plus.\n\n**Weaknesses:**\n\n* The candidate is missing the required skill in Basic Statistics, which is a crucial aspect of data analysis.\n* Although not explicitly mentioned, the candidate's experience section is quite vague, and it's unclear if they have any direct experience in data analysis.\n\n**Recommendation:**\n\nBased on the matched skills and strengths, I would recommend shortlisting test_resume for further evaluation. While they lack the required skill in Basic Statistics, their matched skills and educational background make them a promising candidate. It's essential to assess their experience and statistics knowledge in more detail during the next stage of the hiring process."
+    },
+    {
+        "Rank": 6,
+        "Candidate": "resume_02",
+        "NLP Similarity": 39.91,
+        "Skill Match": 57.14,
+        "Final Score": 50.25,
+        "Recommendation": "Do Not Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Excel"
+        ],
+        "Missing Skills": [
+            "Power BI",
+            "Data Analysis",
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "Based on the provided job description and candidate resume, here's a concise evaluation:\n\n**Why the candidate is a good or weak match:**\nThe candidate is a weak match for the Junior Data Analyst position. While they have some of the required skills, there are notable gaps in their proficiency, particularly in Power BI, Data Analysis, and Basic Statistics.\n\n**Important strengths:**\nThe candidate has a strong foundation in Python, SQL, and Pandas, which are essential skills for data analysis.\n\n**Important skill gaps:**\nThe candidate is missing Power BI, which is a key tool for creating visualizations and reports. Additionally, they lack a clear understanding of Data Analysis and Basic Statistics, which are critical components of the job.\n\n**Final recommendation:**\nBased on the evaluation, I recommend DO NOT SHORTLIST the candidate. While they have some relevant skills, their gaps in Power BI, Data Analysis, and Basic Statistics make it unlikely that they can meet the job requirements."
+    },
+    {
+        "Rank": 7,
+        "Candidate": "resume_06",
+        "NLP Similarity": 36.02,
+        "Skill Match": 57.14,
+        "Final Score": 48.69,
+        "Recommendation": "Do Not Shortlist",
+        "Matched Skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "Missing Skills": [
+            "Python",
+            "Pandas",
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "**Evaluation of Candidate: Resume_06**\n\n**Matched Skills:** The candidate has matched skills in SQL, Excel, Power BI, and Data Analysis, which are crucial for the Junior Data Analyst role.\n\n**Missing Skills:** Unfortunately, the candidate is missing essential skills in Python, Pandas, and Basic Statistics, which are fundamental for data analysis tasks.\n\n**Strengths:** The candidate's experience in data analysis, internships, and related technical roles suggests they have some practical experience, which is a plus.\n\n**Skill Gaps:** The candidate lacks hands-on experience with Python and Pandas, which are critical tools for data analysis. Additionally, Basic Statistics is an essential skill for a Junior Data Analyst, and the candidate is missing it.\n\n**Final Recommendation:** Do Not Shortlist. While the candidate has some relevant skills, the missing skills in Python, Pandas, and Basic Statistics make it difficult to assess their overall suitability for the role. With additional training or experience, the candidate may become a stronger contender, but for now, they do not meet the minimum requirements."
+    },
+    {
+        "Rank": 8,
+        "Candidate": "resume_09",
+        "NLP Similarity": 32.41,
+        "Skill Match": 57.14,
+        "Final Score": 47.25,
+        "Recommendation": "Do Not Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Data Analysis"
+        ],
+        "Missing Skills": [
+            "Pandas",
+            "Power BI",
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "Evaluation:\n\nThe candidate is a weak match for the Junior Data Analyst role. Although they possess essential skills such as Python, SQL, Excel, and Data Analysis, there are significant skill gaps that need to be addressed.\n\nImportant strengths:\n\n* Demonstrated proficiency in Python and SQL, which are fundamental skills for data analysis.\n* Experience with Excel and Data Analysis, which can be applied to various data analysis tasks.\n* Relevant education in a related field, which indicates a strong foundation in computer science and mathematics.\n\nImportant skill gaps:\n\n* Missing the required skill Pandas, which is a crucial library for data manipulation and analysis in Python.\n* Lack of experience with Power BI, which is a popular data visualization tool.\n* Inadequate knowledge of Basic Statistics, which is a critical aspect of data analysis.\n\nFinal recommendation: Do Not Shortlist.\n\nReason: While the candidate has some relevant skills, the significant skill gaps in Pandas, Power BI, and Basic Statistics make it challenging to assess their potential as a Junior Data Analyst. It is essential to prioritize skills that are specific to the role, and the candidate's gaps in these areas raise concerns about their ability to perform the job requirements."
+    },
+    {
+        "Rank": 9,
+        "Candidate": "resume_08",
+        "NLP Similarity": 13.88,
+        "Skill Match": 28.57,
+        "Final Score": 22.69,
+        "Recommendation": "Do Not Shortlist",
+        "Matched Skills": [
+            "Python",
+            "SQL"
+        ],
+        "Missing Skills": [
+            "Pandas",
+            "Excel",
+            "Power BI",
+            "Data Analysis",
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "Evaluation:\n\n1. Why the candidate is a good or weak match:\nThe candidate is a weak match for the Junior Data Analyst position. While they have some relevant skills, such as Python and SQL, they lack essential skills for the role, including Pandas, Excel, Power BI, Data Analysis, and Basic Statistics.\n\n2. Important strengths:\nThe candidate's proficiency in Python is a significant strength, as it is a widely used programming language in data analysis.\n\n3. Important skill gaps:\nThe candidate's skill gaps are significant, particularly in areas such as data analysis, Excel, and Power BI, which are crucial for a Junior Data Analyst. Additionally, lacking a basic understanding of statistics and data analysis methodologies puts the candidate at a disadvantage.\n\n4. Final recommendation:\nDo Not Shortlist. While the candidate has some relevant skills, the significant skill gaps and lack of experience in data analysis make them a less competitive candidate for the Junior Data Analyst position."
+    },
+    {
+        "Rank": 10,
+        "Candidate": "resume_04",
+        "NLP Similarity": 5.45,
+        "Skill Match": 14.29,
+        "Final Score": 10.75,
+        "Recommendation": "Do Not Shortlist",
+        "Matched Skills": [
+            "SQL"
+        ],
+        "Missing Skills": [
+            "Python",
+            "Pandas",
+            "Excel",
+            "Power BI",
+            "Data Analysis",
+            "Basic Statistics"
+        ],
+        "AI Reasoning": "Evaluation of Candidate resume_04 against the Junior Data Analyst job description:\n\n**Why the candidate is a good or weak match:**\nThe candidate has some matched skills, specifically SQL, but lacks essential skills such as Python, Pandas, Excel, Power BI, Data Analysis, and Basic Statistics, which are critical for the role.\n\n**Important strengths:**\nThe candidate has demonstrated a basic understanding of SQL, which is a fundamental skill for data analysis.\n\n**Important skill gaps:**\nThe candidate is missing essential skills for data analysis, including Python, Pandas, Excel, Power BI, Data Analysis, and Basic Statistics. This significant gap in skillset makes it challenging for the candidate to perform the core responsibilities of a Junior Data Analyst.\n\n**Final recommendation:**\nDo Not Shortlist. While the candidate has some matched skills, the significant skill gaps and lack of experience in data analysis make it unlikely that they can meet the requirements of the role."
+    }
+]

@@ -1,0 +1,11 @@
+Name: Kavya Singh
+
+Education:
+B.E. Computer Science
+
+Skills:
+Python, SQL, Pandas, Excel, Data Analysis, Basic Statistics
+
+Experience:
+6 months internship in data analytics.
+Performed data cleaning and exploratory data analysis using Python.
